@@ -104,11 +104,7 @@
 - #### マッチング履歴の検索画面  
 　　検索機能が付いている検索欄があり。    
 　　　1.会社名の指定（input type : text）；  
-　　　2.分野の指定（input type : checkbox）；  
-　　　3.給料の指定（input type : select）；  
-　　　4.留学生の名前（input type : text）；  
-　　　5.専門（input type : select）；  
-　　　6.最高学位（input type : select）；  
+　　　2.留学生の名前（input type : text）；  
 　　捜索ボタン、新規ボタンと管理画面へ戻るボタンがあり。  
 　　検索したマッチングの情報の削除と管理員専用の情報編集画面に進むこと  
 　　　1.留学生番号 ：  
