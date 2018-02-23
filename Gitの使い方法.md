@@ -6,7 +6,8 @@
 ⑤git cloneと　HTTP又はSSHのペスト 　というコマンドでリポジトリをクローンする。  
 ⑥git pullでGITリポジトリから情報をダンロードができる。  
 ⑦CONFLICT があった場合　CONFLICT (content): Merge conflict in app/....php　などのメッセージが見える。  
-⑧提示されるファイル名やパスにより、CONFLICTがあったファイルを直して、git commit　-m　”コメント”　で変更をコミットする。  
+⑧提示されるファイル名やパスにより、CONFLICTがあったファイルを直して、git add する。  
+⑨git commit　-m　”コメント”　で変更をコミットする。  
 （”コメント”とは毎回commitの説明のようなタグである。適切に編集しなさい。）
 # Gitリポジトリを立ち上げる  
 ①GITリポジトリにしたいフォルダにGit Bashする。  
