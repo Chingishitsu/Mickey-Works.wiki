@@ -85,19 +85,28 @@ remote: Resolving deltas: 100% (5/5), completed with 5 local objects.
 To https://github.com/hipapa/new.git  
    b7de67c..35efca7  master -> master  
 
-## 失敗した場合
-以下のような状況を仮定する。  
-他のブランチと同じファイルを編集している時に失敗するメッセージが表す。（例文は今後更新する。）  
-以下の操作に従う。
-①git pull でローカリポジトリの情報を更新する。 
+## 失敗した場合以下のメッセージが提示される。  
+$ git push  
+To https://github.com/Chingishitsu/Mickey-Works.git  
+ ! [rejected]        master -> master (fetch first)  
+error: failed to push some refs to 'https://github.com/Chingishitsu/Mickey-Works.git'  
+hint: Updates were rejected because the remote contains work that you do  
+hint: not have locally. This is usually caused by another repository pushing  
+hint: to the same ref. You may want to first integrate the remote changes  
+hint: (e.g., 'git pull ...') before pushing again.  
+hint: See the 'Note about fast-forwards' in 'git push --help' for details.  
+  
+以下の操作に従う。  
+①git pull でローカリポジトリの情報を更新する。  
+②git push でGItリポジトリに更新した情報を送る。  
  ### CONFLICT があった場合以下のメッセージが提示される。  
 
 Auto-merging res_list.text  
 CONFLICT (content): Merge conflict in templates/test/res_list.text  
 Automatic merge failed; fix conflicts and then commit the result.  
 
-②CONFLICT (content): Merge conflict in templates/test/res_list.text に注目する。（後ろにファイル名とパスが提示されている）    
-③提示されるファイル名やパスにより、CONFLICTがあったファイルを見つける。  
+①CONFLICT (content): Merge conflict in templates/test/res_list.text に注目する。（後ろにファイル名とパスが提示されている）    
+②提示されるファイル名やパスにより、CONFLICTがあったファイルを見つける。  
 　
 <<<<<<< HEAD  
 あまみはるか 17  
@@ -115,10 +124,10 @@ Automatic merge failed; fix conflicts and then commit the result.
 がなはひびき ｓだｆ  
  />>>>>>> songs    　　
 
-④訂正をしてから、ファイルを保存し、git add コマンドを執行する。    
-⑤git commit　-m　”コメント”　ローカルリポジトリの変更をコミットする。     
+③訂正をしてから、ファイルを保存し、git add コマンドを執行する。    
+④git commit　-m　”コメント”　ローカルリポジトリの変更をコミットする。     
 * ”コメント”とは毎回commitの説明である、適切に編集しなさい。  
 * ”コメント”にissueの後ろの＃ナンバーを加えると、issueから今回のコミット内容を見ることもできる。  
 
-⑥git push でGItリポジトリに更新した情報を送る。
+⑤git push でGItリポジトリに更新した情報を送る。
 
