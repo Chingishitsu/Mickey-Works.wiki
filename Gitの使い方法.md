@@ -128,3 +128,15 @@ Automatic merge failed; fix conflicts and then commit the result.
 
 ③GItリポジトリまたはローカルリポジトリのどちらかの内容を選ぶ。または、二つの内容を結合し、新たな内容を作ることもできる。  
 ④pullの②番からやり直せば、成功できる。
+# git エラー発生時の対応
+## VI/VIMにに入ってしまった場合  
+①enterキーで　アンダーラインコマンドモードからコマンドモードに移動する。  
+②i/a/o　でコマンドモードから入力モードに移動する。  
+③:wq を入力して、VI/VIMモードから出る。  
+## git add した時に出る改行コードのwarning対応  
+以下のようにメッセージが提示される。  
+$ git add .  
+warning: LF will be replaced by CRLF in app/MstCsub.php.  
+The file will have its original line endings in your working directory.  
+対応  
+$ git config --global core.autoCRLF false　コマンドで解消できる。  
