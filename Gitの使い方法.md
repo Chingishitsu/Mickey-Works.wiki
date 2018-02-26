@@ -125,4 +125,4 @@ Automatic merge failed; fix conflicts and then commit the result.
  />>>>>>>     　　
 
 ③GItリポジトリまたはローカルリポジトリのどちらかの内容を選ぶ。または、二つの内容を結合し、新たな内容を作ることもできる。  
-④pushの②番からやり直せば、成功できる。
+④pullの②番からやり直せば、成功できる。
