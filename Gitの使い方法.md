@@ -95,6 +95,8 @@ no changes added to commit (use "git add" and/or "git commit -a")
 * ”コメント”にissueの後ろの＃ナンバー（例：＃１）を加えると、issueから今回のコミット内容を見ることもできる。   
 
 ③git push でローカルリポジトリのコミットをgitリポジトリに送る。  
+* push の⑤番を参考し、成功までやりなさい。  
+  
 ④git pullでローカルリポジトリを更新する。  
 　ローカルリポジトリに変更情報がなければそのままgit pullしても大丈夫だ。  
 ### CONFLICT があった場合以下のメッセージが提示される。  
