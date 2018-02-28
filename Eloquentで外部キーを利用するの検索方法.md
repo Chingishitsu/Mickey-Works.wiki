@@ -23,3 +23,11 @@ $query->where('ファイル名', '演算子','値');
 $items = Match::whereHas("student", function($query) use ($student_name) {  
             $query->where('name', 'like',"%". $student_name ."%");  
         })->get();  
+
+***
+* 今回の管理者のマッチング一覧の検索は以下を使っています。
+$items = Match::whereHas("student", function($query) use ($student_name) {  
+            $query->where('name', 'like',"%". $student_name ."%");  
+        })->whereHas("company", function($query) use ($company_name) {  
+            $query->where('name', 'like',"%". $company_name ."%");  
+        })->paginate(5);  
