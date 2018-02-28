@@ -13,7 +13,7 @@ public function people()
   return $this->hasMany('App\Person');    
 }  
 3. コントローラーの中に以下の様に追加してください。  
-* 上に　use App\[探したいテーブルのモデル] ;を追加。   
+* 上に　use App\\[探したいテーブルのモデル] ;を追加。   
 * アクションにを以下を追加してください。  
 ＄変数名= [探したいテーブルのモデル]::whereHas("メソッド名", function($query) {    
 $query->where('ファイル名', '演算子','値');  
