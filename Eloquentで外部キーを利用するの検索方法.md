@@ -16,4 +16,8 @@ public function people()
 * ＄変数名= [探したいテーブルのモデル]::whereHas("メソッド名", function($query) {    
 $query->where('ファイル名', '演算子','値');  
 })->後の処理。    
-* もし検索の条件の値は変数の場合は、function($query)のあと、use (＄変数名)を追加してください。  
+* もし検索の条件の値は変数の場合は、function($query)のあと、use (＄変数名)を追加してください。 
+* 以下は例です。  
+$items = Match::whereHas("student", function($query) use ($student_name) {  
+            $query->where('name', 'like',"%". $student_name ."%");  
+        })->get();  
