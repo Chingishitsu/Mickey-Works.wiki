@@ -10,6 +10,6 @@ use Illuminate\Foundation\Auth\User as Authenticatable;
 class Daili extends Authenticatable //继承从Model改成 Auth这个  
 {  
 &nbsp;&nbsp;&nbsp;&nbsp;protected $table = 'adds'; //表名  
-&nbsp;&nbsp;&nbsp;&nbsp;protected $fillable = ['name','mobile','password'];   
-&nbsp;&nbsp;&nbsp;&nbsp;protected $hidden = ['password'];  
+&nbsp;&nbsp;&nbsp;&nbsp;protected $fillable = ['name','mobile','password'];//例    
+&nbsp;&nbsp;&nbsp;&nbsp;protected $hidden = ['password'];//例    
 }
